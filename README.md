@@ -54,7 +54,7 @@ The project includes an HR Analytics Dashboard with visualizations for:
 - Overtime vs Attrition
 - Job Satisfaction vs Attrition
 
-![HR Analytics Dashboard](images/HR_Analytics_Dashboard.png)
+![HR Analytics Dashboard](./images/HR_Analytics_Dashboard.png)
 
 ## Project Structure
 
